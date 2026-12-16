@@ -9,4 +9,4 @@
 
 推送到 `main` 分支且 `docs/` 或 `mkdocs.yml` 发生变化时，工作流会自动运行，将 `site` 目录发布到 `gh-pages` 分支。
 
-网站地址：https://__GH_USER__.github.io/my-docs/
+网站地址：https://zhusitu.github.io/my-docs/
